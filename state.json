@@ -1,11 +1,12 @@
 {
  "failures": {
-  "Conmebol – página de ingressos": 0,
+  "Conmebol – página de ingressos": 1,
   "ElevenTickets – página inicial": 102,
   "Google News": 0
  },
  "initialized": true,
  "last_error": {
+  "Conmebol – página de ingressos": "RuntimeError('resposta vazia (0 bytes)')",
   "ElevenTickets – página inicial": "<HTTPError 403: 'Forbidden'>"
  },
  "last_heartbeat": "2026-11-28",
@@ -458,6 +459,7 @@
   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTExQQzcwb3ZIWVlNNkN4SWY2dW44M2VfdTVqZ3lKcWwtc1F0TkE5WlBTZFdZTWRjWXZvSVJOVnc1cnlrVjljUmVlWGl3SUJsZ29tN2ZrUFFFUE5oVU9Zc2xtYVVPckIxRy1ablQxTmFTb0wyNUUza1Q5WU10SlJzQklkVGtpY2ZGRjEw?oc=5",
   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcmo1bEFPWkJQUEN4YXJjcVpydDFCUlFJSmdJQkNKMjZCWGRJSTF1T2RIYl9Sc3dyN1RmeW9TSjRYcmoxSm9aNUd1bkdWMkpIN25ZdUNQUkNBd3FaN3FUNmp3V3RycFFkd1VoNmdDaWdVMVEwUU11NnVZYkhKanNiel9JdFdXSEFMLWsycXd5Njhydm94M1JYdkxMdGd6Y2l0Ump1Q0s5MDhGZUlvWlZLMEdiaWo4Zjcz?oc=5",
   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRHRIYXRuY2VURUxLLVdWeW9yMjhFUm1UbnBUWWlIUTFzZFNMOTVzNkdkcVV1SGdVWUdnVkFTMk9Kb0tEODI1WDZFMTFiTy1HVzdTVWlGSnAxWHpUR091dkZRaVI5dG9lZWhfelhqOHA0d2VMa1U4YUtxT3ZjRUNtY0tCOFFQVjVGS1RDRWtCYklGaVdiYUdXZllkMnpzaTViLU1xbGh1eDZEZw?oc=5",
-  "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSk9qSmZOUTZqNFR2dzlzajJMTkhRMVlROXNuV2JMODFfSG16V0VVOHdTYzVTbjU2XzFpNld1LUFVZlhFNmFUcXY4dXM5RjdjNmI4bXJqVFNLT1VRQVhCZTF5QWxFb3NxTWNUSGlZMGlqYkZTQi1iQTFJVEktbUctR0Q1dDR5Sjg1bjloVzk0VFduUDFDcDBaMDRXYVA3Sm5hem9Xdm9TMm0wZC1u?oc=5"
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSk9qSmZOUTZqNFR2dzlzajJMTkhRMVlROXNuV2JMODFfSG16V0VVOHdTYzVTbjU2XzFpNld1LUFVZlhFNmFUcXY4dXM5RjdjNmI4bXJqVFNLT1VRQVhCZTF5QWxFb3NxTWNUSGlZMGlqYkZTQi1iQTFJVEktbUctR0Q1dDR5Sjg1bjloVzk0VFduUDFDcDBaMDRXYVA3Sm5hem9Xdm9TMm0wZC1u?oc=5",
+  "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVHMteTNtTXpMaUI2cGptUDBWcmFka2JMV2hCOEVMZ1ZuVGJuTDZqWkx2YWRJZjg1WU9TdVlEenJqd0xzak5qNjRzdFFuN3ZXdDZjR0xVd2VmU01QbW9mY25WZnlEQktaVzl0eDYyd0ZZRmtnd0NNclBkOGtTVmVaMm8yZU9CVTJDaGRWSUdFOENpaXYtUjBiMnhfbWNzSHhJaFRQajBiaWUzRDVLSFAwOHl4WkVvTXBYTnpheEdtbFd6T1NUQ0dTTUE0VUhCRDZ3MkYydEx2RXBtSXh5MVBxYms3NzFUQW8?oc=5"
  ]
 }

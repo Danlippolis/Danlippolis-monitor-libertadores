@@ -1,13 +1,13 @@
 {
  "failures": {
-  "Conmebol – página de ingressos": 0,
+  "Conmebol – página de ingressos": 1,
   "ElevenTickets – página inicial": 102,
-  "Google News": 1
+  "Google News": 0
  },
  "initialized": true,
  "last_error": {
-  "ElevenTickets – página inicial": "<HTTPError 403: 'Forbidden'>",
-  "Google News": "<HTTPError 503: 'Service Unavailable'>"
+  "Conmebol – página de ingressos": "RuntimeError('resposta vazia (0 bytes)')",
+  "ElevenTickets – página inicial": "<HTTPError 403: 'Forbidden'>"
  },
  "last_heartbeat": "2026-11-28",
  "pages": {
@@ -461,6 +461,8 @@
   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRHRIYXRuY2VURUxLLVdWeW9yMjhFUm1UbnBUWWlIUTFzZFNMOTVzNkdkcVV1SGdVWUdnVkFTMk9Kb0tEODI1WDZFMTFiTy1HVzdTVWlGSnAxWHpUR091dkZRaVI5dG9lZWhfelhqOHA0d2VMa1U4YUtxT3ZjRUNtY0tCOFFQVjVGS1RDRWtCYklGaVdiYUdXZllkMnpzaTViLU1xbGh1eDZEZw?oc=5",
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSk9qSmZOUTZqNFR2dzlzajJMTkhRMVlROXNuV2JMODFfSG16V0VVOHdTYzVTbjU2XzFpNld1LUFVZlhFNmFUcXY4dXM5RjdjNmI4bXJqVFNLT1VRQVhCZTF5QWxFb3NxTWNUSGlZMGlqYkZTQi1iQTFJVEktbUctR0Q1dDR5Sjg1bjloVzk0VFduUDFDcDBaMDRXYVA3Sm5hem9Xdm9TMm0wZC1u?oc=5",
   "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVHMteTNtTXpMaUI2cGptUDBWcmFka2JMV2hCOEVMZ1ZuVGJuTDZqWkx2YWRJZjg1WU9TdVlEenJqd0xzak5qNjRzdFFuN3ZXdDZjR0xVd2VmU01QbW9mY25WZnlEQktaVzl0eDYyd0ZZRmtnd0NNclBkOGtTVmVaMm8yZU9CVTJDaGRWSUdFOENpaXYtUjBiMnhfbWNzSHhJaFRQajBiaWUzRDVLSFAwOHl4WkVvTXBYTnpheEdtbFd6T1NUQ0dTTUE0VUhCRDZ3MkYydEx2RXBtSXh5MVBxYms3NzFUQW8?oc=5",
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaXJrdkRKMVVaMWNVRTlQd2hkNW1RY2c3RjZrS0VpTVNoaXNPZ2REMks4cGx2Rk1DV2VCM0pDVkl1eEYzaVdDQnU5amk1SWIwTjY0NVZ3QlZNcVAzdUd1bmpVNUFoV3I1cVNMRVRpLTFKMzlQVUpKZ1NZMUhUaEV3TlV0Y19nUXNTbVZ1dUdpUjFDRWozYV8xaGxtcHJfRVpDUDIzWWU1YXRfZw?oc=5"
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaXJrdkRKMVVaMWNVRTlQd2hkNW1RY2c3RjZrS0VpTVNoaXNPZ2REMks4cGx2Rk1DV2VCM0pDVkl1eEYzaVdDQnU5amk1SWIwTjY0NVZ3QlZNcVAzdUd1bmpVNUFoV3I1cVNMRVRpLTFKMzlQVUpKZ1NZMUhUaEV3TlV0Y19nUXNTbVZ1dUdpUjFDRWozYV8xaGxtcHJfRVpDUDIzWWU1YXRfZw?oc=5",
+  "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS1RCV2hUWURoNTF4b05vc0JTcFR5UGFIeFV3RF9VeWRTTF85dG1OMDVUc0tPX2g2R1dlUmtRYnVqNHlxTGdXbnU0RE9DQXBmajRjYlFzY1FzSU8wODF5a2txZ0ZiR2I3RXo2OHpjQXBfY1BfcGRhcUttUFA5YmdIbXF2TkxDUW9QSzBXTnN3RnZXWkd3aVBDTFczTFVMZHpsMWVWbTIzOTNZbzZrS09Rak5LZFFhdU9HT1ZXbG1hTFpDeXdBU3RpTGR4SFhZTU0?oc=5",
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeFVZdnlxUkttQzAwQ0VBanBEV0tzb0ppQlFOYTVWQ0xFQmFXRnM3TWN0cDJsVzQ5ZFBTaGNfcjNxV2xmU00zTHoxRkRqVldZY252ZWNXbzFVNzJZNlhkWENEME5YSWE3Um82eVA1a1R3YmhfWFBsTzk0X1YzbnFJMVp5Q2htaUZnb3BjNGJmdGVsb1pfdUthU29NNDlSdFpxTXJjYzVkS04za0tuaS1ZdVZHLXN0aUVEUHRsT09B?oc=5"
  ]
 }
